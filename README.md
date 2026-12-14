@@ -324,6 +324,7 @@ For research and debugging:
 - [SGs](https://github.com/fasferraz/SGs) `[2023-10]` - This is a MSS SGs SCTP Server written in python3 that can be used with a MME to test some SGs features, like IMSI Attach, Location Update, SMS (Sending/Receiving/Alerting) or Paging (for SMS or CS-Fallback).
 - [dra-guard](https://github.com/acassen/dra-guard) `[2025-08]` - DRA-Guard is a SCTP proxy offering access to Diameter payload.
 - [gtp-guard](https://github.com/acassen/gtp-guard) `[2026-02]` - The main goal of this project is to provide robust and secure extensions to GTP protocol (GPRS Tunneling Protocol).
+- [VectorCore](https://github.com/vectorcore-mobile) `[2026-12]` - Mobile core network functions written in Go: HSS/HLR/EIR with 5G UDM/UDR, PCRF/PCF, MME, SGW and SMF/UPF (PGW-C/U) with eBPF dataplanes, and a Diameter Routing Agent. [HSS](https://github.com/vectorcore-mobile/vectorcore-hss) / [MME](https://github.com/vectorcore-mobile/vectorcore-mme) / [SGW](https://github.com/vectorcore-mobile/vectorcore-sgw) / [SMF/UPF](https://github.com/vectorcore-mobile/vectorcore-UPF) / [DRA](https://github.com/vectorcore-mobile/vectorcore-dra).
 
 ### 3G
 
@@ -366,6 +367,7 @@ For research and debugging:
 - [DjangoPBX](https://codeberg.org/DjangoPBX/DjangoPBX) `[2026-02]` - Full-featured domain-based multi-tenant PBX driven by Django and FreeSWITCH with REST API, call center, and provisioning. Hosted on **Codeberg**.
 - [Sofia-SIP](https://github.com/freeswitch/sofia-sip) `[2025-11]` - Open-source SIP User-Agent library (RFC3261 compliant) maintained by FreeSWITCH. Originally from Nokia Research Center.
 - [OpalVOIP](https://sourceforge.net/projects/opalvoip/) - C++ multi-platform VoIP library supporting H.323, SIP, and IAX2. Used by Ekiga softphone. Hosted on **SourceForge**.
+- [vectorcore-IMS](https://github.com/vectorcore-mobile/vectorcore-IMS) `[2026-12]` - IMS core written in Go (P/I/S/E-CSCF, IBCF, BGCF, LRF) for VoLTE, VoNR and VoWiFi, with Rx policy control and IPsec.
 
 ### SS7
 
@@ -380,6 +382,7 @@ For research and debugging:
 - [smppgui](https://github.com/ukarim/smppgui) `[2025-07]` - SMPP gui client
 - [Kannel](https://www.kannel.org/) - Compact and powerful open source WAP and SMS gateway, used globally for SMS delivery at scale. [SourceForge](https://sourceforge.net/projects/kannelrelease/).
 - [Jasmin SMS Gateway](https://github.com/jookies/jasmin) `[2024-06]` - Open source SMS gateway in Python/Twisted with SMPP and HTTP APIs, message routing/filtering, and real-time billing.
+- [vectorcore-smsc](https://github.com/vectorcore-mobile/vectorcore-smsc) `[2026-12]` - Multi-interface SMSC and IP-SM-GW written in Go: SMS over IMS (SIP), SMPP server/client, SIP SIMPLE, and SMS-in-MME via SGd/S6c.
 
 ## Satellite Communication
 - [Hughes_OneWeb_Monitor](https://github.com/nickvsnetworking/Hughes_OneWeb_Monitor) `[2025-04]` - Hughes OneWeb Terminal Prometheus Exporter
@@ -431,6 +434,8 @@ For research and debugging:
 - [SWu-IKEv2](https://github.com/sysmocom/SWu-IKEv2) `[2021-08]` - This is a SWu client emulator done in python3 that establishes an IKEv2/IPSec tunnel with an ePDG. This application implements not only the control plane of SWu (IKEv2) but also the user plane (IPSec).
 - [osmo-epdg](https://gitea.osmocom.org/erlang/osmo-epdg) - Implement an ePDG with an embedded AAA server. osmo-ePDG also requires a modify strongswan.
 - [NWu-Non3GPP-5GC](https://github.com/fasferraz/NWu-Non3GPP-5GC) `[2024-09]` - NWu IKEv2/IPSec dialer for 5GC N3IWF (Non-3GPP Interworking Function). From the author of eNB s1 emulator and gtp_dialer.
+- [vectorcore-ePDG](https://github.com/vectorcore-mobile/vectorcore-ePDG) `[2026-12]` - ePDG written in Go for VoWiFi calling, with IKEv2/IPsec SWu and a BPF GTP-U dataplane.
+- [vectorcore-aaa](https://github.com/vectorcore-mobile/vectorcore-aaa) `[2026-12]` - 3GPP AAA server written in Erlang for non-3GPP access (SWm, SWx, STa, S6b), used with vectorcore-ePDG.
 
 
 ### Diameter
